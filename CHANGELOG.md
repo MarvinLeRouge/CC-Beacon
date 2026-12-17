@@ -58,6 +58,7 @@ To regenerate locally, run `npx git-cliff -o CHANGELOG.md`.
 - *(coverage)* Raise the coverage floor to 85% (CI-004)
 - *(security)* Scan staged changes for secrets with gitleaks (CI-005)
 - *(deploy)* Run one deploy at a time (CI-006)
+- *(github)* Adopt the standard pull request template (CHORE-005)
 ## [2.0.0] - 2026-08-04
 
 ### 🚀 Features
