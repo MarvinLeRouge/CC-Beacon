@@ -46,3 +46,4 @@
 - [x] CI-005 - Scan staged changes for secrets with gitleaks in the pre-commit hook
 - [x] CI-006 - Run one deploy at a time (concurrency group), so close merges no longer remove each other's containers
 - [x] CHORE-005 - Standard pull request template and PR title rule in CONTRIBUTING
+- [x] CHORE-006 - Dependabot waits 7 days before proposing a newly published version (`cooldown` on every ecosystem), against malicious or unstable releases pulled in on day one; security updates are not delayed
