@@ -14,7 +14,7 @@
 
 ### Dev
 
-Run the API directly with `uvicorn api.main:app --reload --port 8000` (see [`CONTRIBUTING.md`](../CONTRIBUTING.md)). No Docker Compose stack is needed for local development.
+Run the API directly with `TOKEN=dev-token CC_BEACON_DATA_DIR=/tmp/cc-beacon uv run --project api uvicorn api.main:app --reload --port 8000` (see [`CONTRIBUTING.md`](../CONTRIBUTING.md)). No Docker Compose stack is needed for local development.
 
 ### Prod: pipeline
 
@@ -76,4 +76,4 @@ cd /home/mlr/marvinlerouge.dev/cc-beacon/compose && docker compose pull && docke
 }
 ```
 
-`~/.CC-Beacon/` is excluded from the repo via `.gitignore`.
+`~/.CC-Beacon/` is outside the repository, so the token is never committed.

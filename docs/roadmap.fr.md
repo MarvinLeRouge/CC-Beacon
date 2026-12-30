@@ -8,7 +8,7 @@
 **Source :** tags git et historique des releases
 
 > Les deux versions majeures sont terminées. Ce fichier est conservé comme trace
-> historique ; voir le [README](../README.fr.md#feuille-de-route) pour une synthèse
+> historique ; voir le [README](../README.fr.md#️-feuille-de-route) pour une synthèse
 > courte et le statut actuel.
 
 ---
@@ -49,3 +49,4 @@
 - [x] CHORE-005 - Modèle de pull request standard et règle de titre de PR dans CONTRIBUTING
 - [x] CHORE-006 - Dependabot attend 7 jours avant de proposer une version tout juste publiée (`cooldown` sur chaque écosystème), contre les versions malveillantes ou instables reprises dès le premier jour ; les mises à jour de sécurité ne sont pas retardées
 - [x] DOCS-001 - Aligner l'introduction du README sur les autres projets du portfolio (menu de langue, titre, accroche, badges de stack et de qualité, Concept)
+- [x] DOCS-002 - Aligner les sections du README sur les autres projets du portfolio (noms, ordre, un pictogramme par section) et corriger le lancement local documenté (TOKEN et dossier de données)
