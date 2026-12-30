@@ -19,8 +19,8 @@ git clone https://github.com/MarvinLeRouge/CC-Beacon.git
 cd CC-Beacon
 (cd api && uv sync)   # creates api/.venv from api/uv.lock
 uv run --project api pre-commit install   # once, to enable the local quality gate
-cp config.example.json ~/.CC-Beacon/config.json   # fill in token, base_url, sl1_label
-uv run --project api uvicorn api.main:app --reload --port 8000
+mkdir -p ~/.CC-Beacon && cp -n config.example.json ~/.CC-Beacon/config.json   # fill in token, base_url, sl1_label
+TOKEN=dev-token CC_BEACON_DATA_DIR=/tmp/cc-beacon uv run --project api uvicorn api.main:app --reload --port 8000
 ```
 
 ## Running tests

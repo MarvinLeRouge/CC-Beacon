@@ -36,6 +36,7 @@ To regenerate locally, run `npx git-cliff -o CHANGELOG.md`.
 - Align readme tagline with repository description
 - Document uv and python 3.14, add dependabot (CHORE-001)
 - *(readme)* Align introduction with the portfolio
+- *(readme)* Align sections with the portfolio
 
 ### ⚙️ Miscellaneous Tasks
 
